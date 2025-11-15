@@ -9,5 +9,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: detec secret
         run: |
-          echo Add other actions to build,
-          echo test, and deploy your project.
+          pip install detect-secrets
+          detect-secrets scan
